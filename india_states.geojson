@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "ST_NM": "ANDAMAN AND NICOBAR ISLANDS" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [[[ [92.5, 13.5], [92.7, 13.5], [92.7, 13.7], [92.5, 13.7], [92.5, 13.5] ]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ST_NM": "ANDHRA PRADESH" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.0, 13.0], [84.0, 13.0], [84.0, 19.0], [77.0, 19.0], [77.0, 13.0]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "ST_NM": "DELHI" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.8, 28.4], [77.4, 28.4], [77.4, 28.9], [76.8, 28.9], [76.8, 28.4]]]
+      }
+    }
+  ]
+}
